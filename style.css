@@ -1,0 +1,128 @@
+/* Reset Geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #212529;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Menu Superior Fixo (Estilo Sistema Moderno) */
+.barra-topo {
+    background-color: #0b5137; /* Verde Escuro */
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.barra-topo .logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.barra-topo .menu a {
+    color: #d1e7dd;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.barra-topo .menu a:hover, .barra-topo .menu a.ativo {
+    color: #ffffff;
+    background-color: #198754; /* Destaque verde claro no menu */
+}
+
+/* Estrutura de Duas Colunas (Layout Dashboard) */
+.layout-principal {
+    flex: 1;
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    margin: 30px auto;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+/* Coluna Lateral */
+.barra-lateral {
+    flex: 1;
+    background-color: #e2e8f0; /* Fundo cinza azulado */
+    padding: 25px;
+    border-radius: 8px;
+    height: fit-content;
+    border-left: 5px solid #0b5137;
+}
+
+.barra-lateral h3 {
+    color: #0b5137;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+}
+
+.barra-lateral p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #4a5568;
+}
+
+/* Área de Texto Principal */
+.conteudo-principal {
+    flex: 3;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.conteudo-principal h1 {
+    color: #0b5137;
+    font-size: 2rem;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #edf2f7;
+    padding-bottom: 15px;
+}
+
+.conteudo-principal p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    text-align: justify;
+    color: #2d3748;
+}
+
+/* Rodapé Simples */
+footer {
+    background-color: #212529;
+    color: #a0aec0;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.85rem;
+    margin-top: auto;
+}
+
+/* Responsivo para telas menores */
+@media (max-width: 768px) {
+    .layout-principal {
+        flex-direction: column;
+        margin: 15px auto;
+    }
+    .barra-topo {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
